@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="The portfolio of Hemkumar, an MBBS doctor exploring thoughtful software and human-centered technology."
+    />
+    <meta name="theme-color" content="#f6f5f0" />
+    <title>Hemkumar — Doctor &amp; Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Hemkumar home">
+        <span class="wordmark-mark">H<span>.</span></span>
+        <span>HEMKUMAR</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a class="nav-contact" href="#connect">Let's connect <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> MBBS · Curious about code</p>
+          <h1>Care for people.<br />Curiosity for <span class="accent-text">what's next.</span></h1>
+          <p class="hero-intro">
+            I'm Hemkumar, an MBBS doctor and budding developer exploring how thoughtful
+            technology can make a difference in people's lives.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#about">A little about me <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#interests">Explore my interests <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="hero-note"><span class="note-line"></span> Grounded in medicine. Growing through code.</p>
+        </div>
+
+        <div class="hero-art" aria-label="A visual blend of medicine and software development">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-cross" aria-hidden="true"><span></span><span></span></div>
+          <div class="art-card">
+            <div class="art-card-top"><span>HEMKUMAR</span><span class="art-dots">•••</span></div>
+            <div class="art-code" aria-hidden="true">
+              <p><span class="code-muted">01</span> <span class="code-pink">const</span> <span class="code-blue">path</span> = {</p>
+              <p><span class="code-muted">02</span> &nbsp; medicine: <span class="code-yellow">"people"</span>,</p>
+              <p><span class="code-muted">03</span> &nbsp; code: <span class="code-yellow">"possibility"</span>,</p>
+              <p><span class="code-muted">04</span> &nbsp; mindset: <span class="code-yellow">"always learning"</span></p>
+              <p><span class="code-muted">05</span> };</p>
+              <p class="code-cursor"><span class="code-muted">06</span> <span class="cursor-block"></span></p>
+            </div>
+            <div class="art-card-foot"><span class="pulse-dot"></span> OPEN TO WHAT'S NEXT</div>
+          </div>
+          <div class="floating-label label-top"><span class="label-icon">✳</span> HUMAN FIRST</div>
+          <div class="floating-label label-bottom"><span class="label-icon label-code">&lt;/&gt;</span> BUILDING &amp; LEARNING</div>
+          <span class="art-index">01 — 02</span>
+        </div>
+        <div class="hero-bottom">
+          <span>BASED IN INDIA</span>
+          <span class="hero-bottom-center"><span></span> MEDICINE × TECHNOLOGY</span>
+          <a href="#about">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+
+      <section class="about section-wrap" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">01 / THE PERSON BEHIND THE PATH</p>
+          <span class="section-index">A bit about me</span>
+        </div>
+        <div class="about-grid">
+          <h2>Two worlds.<br />One <span class="accent-text">human</span> focus.</h2>
+          <div class="about-copy">
+            <p class="about-lead">
+              Medicine taught me to look closely, listen well, and keep people at the center.
+              Coding gives me another way to turn curiosity into something useful.
+            </p>
+            <p>
+              I'm at the beginning of my developer journey: learning, experimenting, and
+              discovering where these two fields can meet. I believe the best technology
+              starts with understanding the people it is meant to serve.
+            </p>
+            <div class="about-tags">
+              <span>MBBS</span><span>Curious by nature</span><span>Learning through building</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="interests section-wrap" id="interests">
+        <div class="section-heading">
+          <p class="eyebrow">02 / WHERE I'M LOOKING</p>
+          <span class="section-index">Ideas in progress</span>
+        </div>
+        <div class="interests-intro">
+          <h2>Still learning.<br /><span class="accent-text">Already imagining.</span></h2>
+          <p>I'm exploring the space between healthcare and technology—one question, one new skill, and one small step at a time.</p>
+        </div>
+        <div class="interest-list">
+          <article class="interest-card">
+            <span class="interest-number">01</span>
+            <div><h3>Health, made clearer</h3><p>Digital experiences that help people find, understand, and use health information.</p></div>
+            <span class="interest-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="interest-card">
+            <span class="interest-number">02</span>
+            <div><h3>Tools that give time back</h3><p>Thoughtful software that could make everyday healthcare work a little simpler.</p></div>
+            <span class="interest-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="interest-card">
+            <span class="interest-number">03</span>
+            <div><h3>Learning by making</h3><p>Growing my development skills through small experiments and practical projects.</p></div>
+            <span class="interest-arrow" aria-hidden="true">↗</span>
+          </article>
+        </div>
+        <p class="interest-footnote"><span>↳</span> These are directions I'm exploring—not claims about finished projects.</p>
+      </section>
+
+      <section class="connect section-wrap" id="connect">
+        <div class="connect-decoration" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <p class="eyebrow">A GOOD PLACE TO START</p>
+        <h2>Have an idea where<br />health meets <span class="accent-text">technology?</span></h2>
+        <p class="connect-copy">I'm always glad to learn from thoughtful people and interesting ideas.</p>
+        <a class="button button-light" href="mailto:?subject=Hello%20Hemkumar">Start a conversation <span aria-hidden="true">↗</span></a>
+        <p class="connect-hint">Your email app will open with a message addressed to Hemkumar.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap">
+      <a class="wordmark footer-wordmark" href="#home"><span class="wordmark-mark">H<span>.</span></span><span>HEMKUMAR</span></a>
+      <p>Doctor by training. Developer in the making.</p>
+      <a class="back-to-top" href="#home">BACK TO TOP <span aria-hidden="true">↑</span></a>
+      <span class="footer-year">© <span id="year"></span></span>
+    </footer>
+  </body>
+</html>
